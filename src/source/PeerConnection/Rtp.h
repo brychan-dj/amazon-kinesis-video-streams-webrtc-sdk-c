@@ -78,6 +78,8 @@ typedef struct {
 
     UINT32 rtcpReportsTimerId;
 
+    UINT32 mediaSectionId;
+
     MUTEX statsLock;
     RtcOutboundRtpStreamStats outboundStats;
     RtcRemoteInboundRtpStreamStats remoteInboundStats;

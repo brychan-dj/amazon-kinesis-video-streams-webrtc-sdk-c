@@ -140,7 +140,7 @@ typedef struct {
 
     // congestion control
     // https://tools.ietf.org/html/draft-holmer-rmcat-transport-wide-cc-extensions-01
-    UINT16 twccExtId;
+    UINT16 twccExtIds[MAX_SDP_SESSION_MEDIA_COUNT];
     MUTEX twccLock;
     PTwccManager pTwccManager;
     RtcOnSenderBandwidthEstimation onSenderBandwidthEstimation;
